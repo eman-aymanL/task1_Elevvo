@@ -1,0 +1,82 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+#toggleBtn{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 1001;
+    color: #fff;
+    background-color: #333;
+    padding: 10px 12px;
+    border-radius: 5px;
+}
+
+#sideBar{
+    background-color: #333;
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: -250px; 
+    transition: all 0.6s ease;
+    color: #fff;
+    padding-top: 20px;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+#sideBar.open{
+    right: 0;
+}
+
+#sideBar .logo{
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+#sideBar ul{
+    list-style: none;
+    padding: 0;
+}
+
+#sideBar ul li{
+    padding: 15px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.6s;
+}
+
+#sideBar ul li:hover{
+    background-color: #444;
+}
+
+#sideBar ul li i{
+    width: 20px;
+    text-align: center;
+}
+
+#sideBar .logo img{
+    width: 60%;    
+}
+
+
+@media (max-width: 768px){
+    #sideBar{
+        width: 70%;
+        right: -70%;
+    }
+
+    #sideBar.open{
+        right: 0;
+    }
+}
